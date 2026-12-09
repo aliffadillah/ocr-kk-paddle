@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Runtime output
+outputs/
+*.log
+
+# PaddleOCR / PaddleX model cache
+.paddlex/
+.paddleocr/
+.env.*
+
+# samples 
+samples/
+
+# model 
+model/

@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+.DS_Store
+.idea/
+.vscode/
+outputs/
+.env
+*.log
+Dockerfile
+.dockerignore
+README.md
+.env.*
