@@ -1,0 +1,17 @@
+[package]
+name = "kk-text"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "Cleaning and validating the NIK and birth-date strings the OCR returns"
+
+[dependencies]
+regex = "1.13.2"
+
+[dev-dependencies]
+serde_json = "1"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[workspace]

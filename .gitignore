@@ -24,3 +24,8 @@ samples/
 
 # model 
 model/
+
+# Rust port
+target/
+rust/app-cases/
+rust/inputs/
