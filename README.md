@@ -114,3 +114,4 @@ Response:
 - Update `.dockerignore` if you add model files elsewhere. `outputs/` and `.venv/` are excluded from the build context.
 # ocr-kk-paddle
 # ocr-kk-paddle
+# ocr-kk-rust
